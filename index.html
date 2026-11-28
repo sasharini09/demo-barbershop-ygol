@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>УГОЛ — барбершоп у м. Первомайская</title>
+  <meta name="description" content="Мужские и женские стрижки, фейд, детейлинг бороды, окрашивание. Онлайн-запись к мастеру. Каждый день с 9:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__mark"></span><span class="js-salon-name"></span></a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#booking">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="header__phone js-phone-link"><span class="js-phone"></span></a>
+        <a href="#booking" class="btn btn--accent btn--sm">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="status js-status"><span class="status__dot"></span><span class="js-status-text">…</span></div>
+        <h1>Стрижка,<br>после которой<br><span class="hl">хочется в зеркало</span></h1>
+        <p class="hero__lead">Мужской и женский зал в одном месте. Фейды, бороды, стрижки и окрашивание. Запишитесь онлайн за минуту и выберите удобное окно у своего мастера.</p>
+        <div class="hero__buttons">
+          <a href="#booking" class="btn btn--accent">Записаться онлайн</a>
+          <a href="#services" class="btn btn--line">Услуги и цены</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__badge">4,9 ★<small>238 отзывов на Яндекс Картах</small></div>
+        <ul class="hero__facts">
+          <li><b>4</b> мастера</li>
+          <li><b>2</b> зала: мужской и женский</li>
+          <li><b>7</b> дней в неделю</li>
+        </ul>
+        <div class="hero__hours js-hours-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Услуги и цены</h2>
+        <div class="seg js-hall-tabs">
+          <button data-hall="men" class="is-active">Мужской зал</button>
+          <button data-hall="women">Женский зал</button>
+        </div>
+      </div>
+      <div class="services js-services"></div>
+    </div>
+  </section>
+
+  <!-- МАСТЕРА -->
+  <section class="section section--dark" id="masters">
+    <div class="container">
+      <div class="section-head"><h2>Мастера</h2><p>Выберите своего — и запишитесь в свободное окно</p></div>
+      <div class="masters js-masters"></div>
+    </div>
+  </section>
+
+  <!-- ОНЛАЙН-ЗАПИСЬ -->
+  <section class="section" id="booking">
+    <div class="container">
+      <div class="section-head"><h2>Онлайн-запись</h2><p>Окна по 30 минут. Занятое время недоступно.</p></div>
+      <div class="booking">
+        <div class="booking__steps">
+          <div class="step">
+            <div class="step__title"><span>1</span>Услуга</div>
+            <select class="input js-b-service"></select>
+          </div>
+          <div class="step">
+            <div class="step__title"><span>2</span>Мастер</div>
+            <div class="chips js-b-masters"></div>
+          </div>
+          <div class="step">
+            <div class="step__title"><span>3</span>День</div>
+            <div class="days js-b-days"></div>
+          </div>
+          <div class="step">
+            <div class="step__title"><span>4</span>Время</div>
+            <div class="slots js-b-slots"></div>
+          </div>
+        </div>
+        <aside class="summary">
+          <h3>Ваша запись</h3>
+          <dl class="summary__list js-summary"></dl>
+          <input class="input js-b-name" placeholder="Ваше имя">
+          <input class="input js-b-phone" type="tel" placeholder="Телефон">
+          <button class="btn btn--accent btn--block js-b-wa">Записаться через WhatsApp</button>
+          <button class="btn btn--line btn--block js-b-tg">Записаться через Telegram</button>
+          <a class="btn btn--line btn--block js-phone-link">Позвонить администратору</a>
+          <p class="summary__note">Мастер подтвердит запись в течение 15 минут.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head"><h2>Отзывы</h2><p>С Яндекс Карт и 2ГИС</p></div>
+      <div class="reviews">
+        <figure class="review"><div class="review__stars">★★★★★</div><blockquote>Сергей сделал лучший фейд в моей жизни. Записался онлайн на 8 вечера после работы — удобно.</blockquote><figcaption>Артём · к Сергею</figcaption></figure>
+        <figure class="review"><div class="review__stars">★★★★★</div><blockquote>Ксения вытащила меня из рыжего в холодный блонд за один визит. Волосы живые, я в восторге.</blockquote><figcaption>Анна · к Ксении</figcaption></figure>
+        <figure class="review"><div class="review__stars">★★★★★</div><blockquote>Хожу с сыном: мне бороду к Ивану, ему под машинку. Быстро, чисто, без очередей.</blockquote><figcaption>Михаил · к Ивану</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section" id="contacts">
+    <div class="container contacts">
+      <div class="contacts__info">
+        <h2>Контакты</h2>
+        <p class="contacts__addr js-address"></p>
+        <p class="muted js-metro"></p>
+        <a class="contacts__phone js-phone-link"><span class="js-phone"></span></a>
+        <div class="js-hours-list hours-plain"></div>
+        <div class="contacts__buttons">
+          <a class="btn btn--accent js-route" target="_blank" rel="noopener">Маршрут</a>
+          <a class="btn btn--line js-tg" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn btn--line js-wa" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="contacts__map"><iframe class="js-map" title="Карта" loading="lazy" allowfullscreen></iframe></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span class="js-year"></span> <span class="js-salon-name"></span></span>
+      <span>Демо-сайт. Салон, мастера и отзывы вымышленные.</span>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn--line js-phone-link">Позвонить</a>
+    <a href="#booking" class="btn btn--accent">Записаться</a>
+  </div>
+
+  <div class="toast js-toast"></div>
+
+  <script src="data.js?v=1"></script>
+  <script src="script.js?v=1"></script>
+</body>
+</html>
